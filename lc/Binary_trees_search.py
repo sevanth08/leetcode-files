@@ -41,3 +41,11 @@ def pre_order_iterated(node):
         if node.right: stk.append(node.right)
         if node.left: stk.append(node.left)
 pre_order_iterated(A)
+
+#for finding max_depth
+#if root is None:   
+#   return 0
+# #return 1+ (maxDepth(root.left),max_Depth(root.right))
+#
+#
+#
