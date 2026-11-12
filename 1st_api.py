@@ -16,7 +16,7 @@ def get_info():
         to_code  =(currency_codes[to_country_name])
         url = f"{base_url}/convert"
     
-        _amount_ =int(input("enter them amount to conver: "))
+        _amount_ =int(input("enter them amount to convert: "))
     
         params = {
         "api_key": API_key
