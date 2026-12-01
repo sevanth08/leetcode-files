@@ -4,6 +4,7 @@ import ast
 API_key = "FwKTdnFCjVecR4w3mmnz6aY5UqK7VfNO"
 base_url = "https://api.currencybeacon.com/v1"
 
+
 def get_info():
     from_country_name = input("Enter From country name: ").capitalize()
     to_country_name = input("Enter TO country name: ").capitalize()
