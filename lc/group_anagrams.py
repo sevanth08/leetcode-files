@@ -3,11 +3,12 @@ This is very good question (11.10.2026)
 we are given a group of anagrams we need to return the anagrams which are a anagrmam in a separate list
 
 input = ["sin","pop","opp","ars"]
-output = [ ["sin"] , ["pop","opp" , ["ars"] ]
+output = [ ["sin"] , ["pop","opp"] , ["ars"] ]
 
 just have a look sin and ars dint have any anagrams in tht group 
 
 """
+
 '''
 # approach 1 (3120ms)
 strs = list(map(str,input("enter the string in list: ").split()))
@@ -40,3 +41,9 @@ for word in strs:
         seen[key] = [] 
     seen[key].append(word)
 print(list(seen.values()))
+
+
+# approach 4 [Gregg Hogg]
+strs = list(map(str,input("enter the string in list: ").split()))
+for word in strs:
+    
