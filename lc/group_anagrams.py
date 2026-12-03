@@ -8,7 +8,7 @@ output = [ ["sin"] , ["pop","opp" , ["ars"] ]
 just have a look sin and ars dint have any anagrams in tht group 
 
 """
-
+'''
 # approach 1 (3120ms)
 strs = list(map(str,input("enter the string in list: ").split()))
 og_words = []
@@ -29,15 +29,14 @@ for key,values in seen.items():
     final_res.append(group)
 print(final_res)
 
-print(seen)
+print(seen)'''
 # approach 2 (146ms)
 
-'''strs = list(map(str,input("enter the string in list: ").split()))
+strs = list(map(str,input("enter the string in list: ").split()))
 seen = {}
 for word in strs:
-    key = "".join(sorted(word))
+    key = ''.join(sorted(word))
     if key not in seen:
         seen[key] = [] 
     seen[key].append(word)
-print(seen)
-print(list(seen.values()))'''
+print(list(seen.values()))
